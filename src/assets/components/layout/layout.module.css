@@ -1,0 +1,9 @@
+body{
+    font-family: 'Ubuntu';
+}
+
+.layout {
+    display: flex;
+    min-height: 100dvh;
+    flex-direction: column;
+}
